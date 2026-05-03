@@ -1,0 +1,36 @@
+NO ./sprites/wall_blue.xpm
+SO ./sprites/wall_green.xpm
+EA ./sprites/wall_grey.xpm
+WE ./sprites/wall_purple.xpm
+F 150,150,150
+C 51,153,253
+D ./sprites/door.xpm
+A1 ./sprites/goon_m0.xpm
+A2 ./sprites/goon_m1.xpm
+A3 ./sprites/goon_m2.xpm
+A4 ./sprites/goon_m3.xpm
+A5 ./sprites/goon_m4.xpm
+A6 ./sprites/goon_m5.xpm
+A7 ./sprites/goon_m6.xpm
+A8 ./sprites/goon_m7.xpm
+A9 ./sprites/goon_m8.xpm
+A10 ./sprites/goon_m9.xpm
+A11 ./sprites/goon_m10.xpm
+A12 ./sprites/goon_m11.xpm
+
+1111A1111
+100000001
+100000001
+A0000000A
+100000001
+1111D1111
+100000001
+100000001
+100000001
+100000001
+1111D1111
+100000001
+100000001
+100000001
+1000N0001
+111111111

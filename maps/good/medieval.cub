@@ -1,0 +1,34 @@
+NO ./sprites/medieval1.xpm
+SO ./sprites/medieval2.xpm
+EA ./sprites/medieval3.xpm
+WE ./sprites/medieval4.xpm
+F 12,17,24
+C 32,37,44
+D ./sprites/medieval_door2.xpm
+A1 sprites/medieval_anim1.xpm
+A2 sprites/medieval_anim2.xpm
+A3 sprites/medieval_anim3.xpm
+A4 sprites/medieval_anim4.xpm
+A5 sprites/medieval_anim5.xpm
+A6 sprites/medieval_anim6.xpm
+A7 sprites/medieval_anim7.xpm
+A8 sprites/medieval_anim8.xpm
+A9 sprites/medieval_anim1.xpm
+A10 sprites/medieval_anim3.xpm
+A11 sprites/medieval_anim5.xpm
+A12 sprites/medieval_anim7.xpm
+
+11A11111A11111111
+10000000000000001
+10000000000000001
+11AADA11A1111ADA1
+10010001010100001
+10011100000100001
+1000000100010A001
+111ADA11111100001
+10000000000100001
+10001100100111111
+11111111ADA1
+A00000000001
+100010001N01
+11A11A111111

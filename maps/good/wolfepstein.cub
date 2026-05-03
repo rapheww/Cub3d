@@ -1,0 +1,28 @@
+NO ./sprites/wolfepstein_n.xpm
+SO ./sprites/wolfepstein_s.xpm
+EA ./sprites/wolfepstein_e.xpm
+WE ./sprites/wolfepstein_w.xpm
+F 138,143,150
+C 110,100,100
+D ./sprites/wolfepstein_door.xpm
+A1 ./sprites/wolf_anim0.xpm
+A2 ./sprites/wolf_anim1.xpm
+A3 ./sprites/wolf_anim2.xpm
+A4 ./sprites/wolf_anim3.xpm
+A5 ./sprites/wolf_anim4.xpm
+A6 ./sprites/wolf_anim5.xpm
+A7 ./sprites/wolf_anim6.xpm
+A8 ./sprites/wolf_anim7.xpm
+A9 ./sprites/wolf_anim8.xpm
+A10 ./sprites/wolf_anim9.xpm
+A11 ./sprites/wolf_anim10.xpm
+A12 ./sprites/wolf_anim11.xpm
+
+1111111111
+1000000001
+1D11111D11
+10100010A1
+1010N01001
+1010111011111111
+10000000D000000A
+1111AA1111111111

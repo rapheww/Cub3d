@@ -1,0 +1,34 @@
+NO ./sprites/wall_n.xpm
+SO ./sprites/wall_n.xpm
+EA ./sprites/wall_e.xpm
+WE ./sprites/wall_e.xpm
+F 43,193,199
+C 56,62,66
+D ./sprites/door_dun.xpm
+A1 ./sprites/dun_anim0.xpm
+A2 ./sprites/dun_anim1.xpm
+A3 ./sprites/dun_anim2.xpm
+A4 ./sprites/dun_anim3.xpm
+A5 ./sprites/dun_anim4.xpm
+A6 ./sprites/dun_anim5.xpm
+A7 ./sprites/dun_anim6.xpm
+A8 ./sprites/dun_anim7.xpm
+A9 ./sprites/dun_anim8.xpm
+A10 ./sprites/dun_anim9.xpm
+A11 ./sprites/dun_anim10.xpm
+A12 ./sprites/dun_anim11.xpm
+
+1111A1111
+100000001
+100000001
+A0000000A
+100000001
+1111D1111
+100000001
+100000001
+1111D1111
+100000001
+100000001
+100000001
+1000N0001
+111111111

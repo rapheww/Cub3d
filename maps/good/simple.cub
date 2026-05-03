@@ -1,0 +1,14 @@
+NO ./sprites/wall_blue.xpm
+SO ./sprites/wall_green.xpm
+EA ./sprites/wall_grey.xpm
+WE ./sprites/wall_purple.xpm
+
+F 150,150,150
+C 51,153,253
+
+111111
+100001
+100001
+100N01
+100001
+111111
