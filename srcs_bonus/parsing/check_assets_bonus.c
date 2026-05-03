@@ -6,7 +6,7 @@
 /*   By: rchaumei <rchaumei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/09 17:36:03 by rchaumei          #+#    #+#             */
-/*   Updated: 2026/05/02 16:25:16 by rchaumei         ###   ########.fr       */
+/*   Updated: 2026/05/03 12:51:47 by rchaumei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,11 @@ static int	empty_assets(t_assets *assets)
 		return (1);
 	if (!assets->ceiling)
 		return (1);
+	if (!assets->ceiling[0] || !assets->ceiling[1] || !assets->ceiling[2])
+		return (1);
 	if (!assets->floor)
+		return (1);
+	if (!assets->floor[0] || !assets->floor[1] || !assets->floor[2])
 		return (1);
 	if (!assets->door.p)
 		return (1);
